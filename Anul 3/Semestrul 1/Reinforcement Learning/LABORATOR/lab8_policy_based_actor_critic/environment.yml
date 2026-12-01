@@ -1,0 +1,13 @@
+name: irl-lab8
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - matplotlib
+  - ipykernel
+  - jupyterlab
+  - pip:
+      - "gymnasium>=1,<2"
+      - "torch>=2,<3"
